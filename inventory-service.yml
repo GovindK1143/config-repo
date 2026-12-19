@@ -1,9 +1,11 @@
+
 quickmart:
   security:
     internal:
-      order-service-key: ${ORDER_INVENTORY_SERVICE_KEY}
-      store-service-key: ${INVENTORY_STORE_SERVICE_KEY}
-      pos-service-key: ${POS_INVENTORY_SERVICE_KEY}
+      order-service-key: quickmart-local-order-inventory-key
+      store-service-key: quickmart-local-inventory-store-key
+      pos-service-key: quickmart-local-pos-inventory-key
+
 server:
   port: 8088
 
@@ -26,6 +28,7 @@ spring:
         jdbc:
           time_zone: UTC
         format_sql: false
+
   kafka:
     bootstrap-servers: ${KAFKA_BOOTSTRAP_SERVERS:localhost:9092}
 
@@ -35,7 +38,6 @@ jwt:
 eureka:
   instance:
     prefer-ip-address: true
-
   client:
     service-url:
       defaultZone: http://localhost:8761/eureka
@@ -47,7 +49,6 @@ management:
     web:
       exposure:
         include: health,info,metrics
-
   endpoint:
     health:
       show-details: when-authorized
@@ -55,9 +56,9 @@ management:
 inventory:
   kafka:
     outbox-topic: quickmart.inventory.events
-
   outbox:
     poll-interval-ms: 1000
+
 logging:
   level:
     org.hibernate.SQL: WARN
