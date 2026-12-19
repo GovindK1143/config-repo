@@ -3,6 +3,7 @@ quickmart:
     internal:
       order-service-key: ${ORDER_INVENTORY_SERVICE_KEY}
       store-service-key: ${INVENTORY_STORE_SERVICE_KEY}
+      pos-service-key: ${POS_INVENTORY_SERVICE_KEY}
 server:
   port: 8088
 
@@ -18,13 +19,13 @@ spring:
   jpa:
     hibernate:
       ddl-auto: validate
-    show-sql: true
+    show-sql: false
     open-in-view: false
     properties:
       hibernate:
         jdbc:
           time_zone: UTC
-        format_sql: true
+        format_sql: false
   kafka:
     bootstrap-servers: ${KAFKA_BOOTSTRAP_SERVERS:localhost:9092}
 
@@ -57,3 +58,7 @@ inventory:
 
   outbox:
     poll-interval-ms: 1000
+logging:
+  level:
+    org.hibernate.SQL: WARN
+    org.hibernate.orm.jdbc.bind: WARN
