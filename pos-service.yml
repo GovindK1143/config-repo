@@ -1,3 +1,4 @@
+
 server:
   port: 8089
 
@@ -21,16 +22,14 @@ spring:
           time_zone: UTC
         format_sql: true
 
-# Must match the jwt.secret configured for Auth/Store services.
-# This value matches the existing Store Service configuration at the time of packaging.
 jwt:
   secret: mysupersecretkeywhichislongenough
 
 quickmart:
   security:
     internal:
-      store-service-key: ${POS_STORE_SERVICE_KEY}
-      inventory-service-key: ${POS_INVENTORY_SERVICE_KEY}
+      store-service-key: quickmart-local-pos-store-key
+      inventory-service-key: quickmart-local-pos-inventory-key
 
 eureka:
   instance:
