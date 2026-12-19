@@ -1,8 +1,8 @@
 quickmart:
   security:
     internal:
-      inventory-service-key: ${INVENTORY_STORE_SERVICE_KEY}
-      pos-service-key: ${POS_STORE_SERVICE_KEY}
+      inventory-service-key: quickmart-local-inventory-store-key
+      pos-service-key: quickmart-local-pos-store-key
 server:
   port: 8087
 
