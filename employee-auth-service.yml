@@ -22,7 +22,6 @@ spring:
 eureka:
   instance:
     prefer-ip-address: true
-    instance-id: ${spring.application.name}:${server.port}
 
   client:
     register-with-eureka: true
@@ -42,9 +41,8 @@ management:
 
 employee-auth:
   jwt:
-    issuer: http://localhost:8090
-    audience: quickmart-employee
-    access-token-expiration-seconds: 900
-    refresh-token-expiration-seconds: 604800
-    private-key-location: ${EMPLOYEE_JWT_PRIVATE_KEY}
-    public-key-location: ${EMPLOYEE_JWT_PUBLIC_KEY}
+   secret: i9OVf2OF56uq8ASoupCiYVYG8zpCLHDPiQ9T7_54B3ZikTf_h7BZpkQE7KzSC_5L
+   issuer: http://localhost:8090
+   audience: quickmart-employee
+   access-token-expiration-seconds: 900
+   refresh-token-expiration-seconds: 604800
