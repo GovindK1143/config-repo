@@ -6,7 +6,7 @@ spring:
     name: employee-auth-service
 
   datasource:
-    url: jdbc:mysql://localhost:3306/employee_auth_db?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=Asia/Kolkata
+    url: jdbc:mysql://localhost:3306/employee_auth_db
     username: root
     password: root
 
