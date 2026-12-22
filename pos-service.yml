@@ -21,8 +21,11 @@ spring:
           time_zone: UTC
         format_sql: true
 
-jwt:
-  secret: mysupersecretkeywhichislongenough
+employee-auth:
+  jwt:
+    secret: ${EMPLOYEE_JWT_SECRET}
+    issuer: http://localhost:8090
+    audience: quickmart-employee
 
 quickmart:
   security:
