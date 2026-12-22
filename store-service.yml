@@ -3,6 +3,7 @@ quickmart:
     internal:
       inventory-service-key: quickmart-local-inventory-store-key
       pos-service-key: quickmart-local-pos-store-key
+
 server:
   port: 8087
 
@@ -26,8 +27,11 @@ spring:
           time_zone: UTC
         format_sql: true
 
-jwt:
-  secret: mysupersecretkeywhichislongenough
+employee-auth:
+  jwt:
+    secret: ${EMPLOYEE_AUTH_JWT_SECRET}
+    issuer: http://localhost:8090
+    audience: quickmart-employee
 
 eureka:
   instance:
