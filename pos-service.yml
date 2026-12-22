@@ -35,7 +35,7 @@ quickmart:
   security:
     internal:
       store-service-key: quickmart-local-pos-store-key
-      inventory-service-key: quickmart-local-pos-inventory-key
+      inventory-service-key: quickmart-local-pos-store-key
 
 eureka:
   instance:
