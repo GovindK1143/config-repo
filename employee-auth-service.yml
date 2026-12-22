@@ -42,6 +42,7 @@ quickmart:
   security:
     internal:
       store-service-key: YOUR_SHARED_INTERNAL_KEY
+employee-auth:
   jwt:
    secret: i9OVf2OF56uq8ASoupCiYVYG8zpCLHDPiQ9T7_54B3ZikTf_h7BZpkQE7KzSC_5L
    issuer: http://localhost:8090
