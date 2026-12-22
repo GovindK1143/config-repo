@@ -3,7 +3,7 @@ quickmart:
     internal:
       order-service-key: quickmart-local-order-inventory-key
       store-service-key: quickmart-local-inventory-store-key
-      pos-service-key: quickmart-local-pos-inventory-key
+      pos-service-key: quickmart-local-pos-store-key
 
 server:
   port: 8088
