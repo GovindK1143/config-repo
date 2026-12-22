@@ -38,7 +38,10 @@ management:
   endpoint:
     health:
       show-details: when-authorized
-
+quickmart:
+  security:
+    internal:
+      store-service-key: OxtxQtkU1smFaFFf/Va+aSi8UbsHyNzLsdsZq/fs61g=
 employee-auth:
   jwt:
    secret: i9OVf2OF56uq8ASoupCiYVYG8zpCLHDPiQ9T7_54B3ZikTf_h7BZpkQE7KzSC_5L
