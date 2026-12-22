@@ -1,6 +1,7 @@
 quickmart:
   security:
-    internal:
+    internal: OxtxQtkU1smFaFFf/Va+aSi8UbsHyNzLsdsZq/fs61g=
+      employee-auth-service-key: SAME_KEY_CONFIGURED_IN_EMPLOYEE_AUTH
       inventory-service-key: quickmart-local-inventory-store-key
       pos-service-key: quickmart-local-pos-store-key
 
